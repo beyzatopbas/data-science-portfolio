@@ -6,3 +6,5 @@ __pycache__/
 # trained models (too large for GitHub)
 *.pkl
 *.h5
+ds_portfolio_backup/
+ds_portfolio_backup.zip
