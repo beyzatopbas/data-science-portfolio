@@ -1,0 +1,12 @@
+{
+  "rows": 244,
+  "cols": [
+    "total_bill",
+    "tip",
+    "sex",
+    "smoker",
+    "day",
+    "time",
+    "size"
+  ]
+}

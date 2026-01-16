@@ -1,0 +1,10 @@
+{
+  "mape": 13.77779431236141,
+  "n_test": 24,
+  "order": [
+    2,
+    1,
+    2
+  ],
+  "note": "AirPassengers dataset missing in this statsmodels version; used seaborn flights instead."
+}
